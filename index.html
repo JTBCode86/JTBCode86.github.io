@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Jean Barbosa, engenheiro de software com foco em sistemas distribuídos, Java, .NET e AWS.">
+  <meta name="theme-color" content="#111a24">
+  <title>Jean Barbosa | Engenharia de Software</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Jean Barbosa, início"><span class="brand-mark">JB<span>.</span></span><span class="brand-text">Jean Barbosa <small>Engenharia de Software</small></span></a>
+      <nav aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#conhecimentos">Conhecimentos</a>
+        <a class="nav-contact" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> ENGENHARIA DE SOFTWARE &amp; ARQUITETURA</p>
+          <h1>Construindo sistemas para o <em>mundo real.</em></h1>
+          <p class="hero-description">Olá, sou <strong>Jean Barbosa</strong>. Transformo desafios complexos em soluções de software robustas, observáveis e orientadas a eventos.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projetos">Explorar projetos <span aria-hidden="true">↘</span></a>
+            <a class="button button-outline" href="https://github.com/JTBCode86">Meu GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="note-line"></span> Java · .NET · Cloud · Sistemas distribuídos</div>
+        </div>
+        <div class="hero-art" aria-label="Diagrama ilustrativo de um sistema orientado a eventos">
+          <div class="art-top"><span>VISÃO DE ARQUITETURA</span><span class="art-dots">● ● ●</span></div>
+          <div class="art-body" aria-hidden="true">
+            <div class="diagram-node node-client"><span class="node-icon">{ }</span><span>Aplicação<small>ENTRADA</small></span></div>
+            <div class="diagram-line line-one"></div>
+            <div class="diagram-node node-event"><span class="node-icon">↗</span><span>Eventos<small>MENSAGERIA</small></span></div>
+            <div class="diagram-line line-two"></div>
+            <div class="diagram-node node-service"><span class="node-icon">◇</span><span>Serviços<small>PROCESSAMENTO</small></span></div>
+            <div class="diagram-pulse"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <div class="art-bottom"><span><i></i> ARQUITETURA ORIENTADA A EVENTOS</span><span>01 / 03</span></div>
+          <div class="art-stamp"><strong>15<span>+</span></strong><small>ANOS EM<br>TECNOLOGIA</small></div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span>SOFTWARE COM PROPÓSITO.</span><a href="#sobre">Conheça minha trajetória <span aria-hidden="true">↓</span></a></div>
+    </section>
+
+    <section class="section about" id="sobre">
+      <div class="container about-grid">
+        <div><p class="section-label"><span>01</span> / SOBRE MIM</p><h2>Experiência que conecta <em>ideias e soluções.</em></h2></div>
+        <div class="about-copy">
+          <p class="lead">Tecnologia é mais do que código: é sobre construir soluções confiáveis para problemas reais.</p>
+          <p>Sou engenheiro de software, pós-graduado pela FIA Business School, com mais de 15 anos de experiência em TI e atuação nos setores financeiro, químico e farmacêutico.</p>
+          <p>Minha trajetória reúne desenvolvimento, bancos de dados e infraestrutura. Hoje, meu foco está em arquiteturas distribuídas, integração entre serviços, cloud e qualidade de software.</p>
+          <a class="text-link" href="https://www.linkedin.com/in/jeanbarbosa">Conheça minha trajetória no LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="container principles">
+        <div><span>01 /</span><strong>Arquitetura</strong><p>Soluções desacopladas e bem estruturadas.</p></div>
+        <div><span>02 /</span><strong>Confiabilidade</strong><p>Resiliência, testes e atenção às falhas.</p></div>
+        <div><span>03 /</span><strong>Observabilidade</strong><p>Visibilidade para entender o comportamento dos sistemas.</p></div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projetos">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-label"><span>02</span> / PROJETOS SELECIONADOS</p><h2>Ideias em <em>ação.</em></h2></div>
+          <p>Projetos públicos e didáticos que demonstram como aplico arquitetura, tecnologia e boas práticas.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="card-top"><span>01 / SISTEMAS DISTRIBUÍDOS</span><a href="https://github.com/JTBCode86/meli-core-engine" aria-label="Ver repositório Meli Core Engine">↗</a></div>
+            <div class="card-visual visual-checkout" aria-hidden="true"><div class="visual-caption">CHECKOUT / FLUXO DISTRIBUÍDO</div><div class="flow"><span>Pedido</span><i>→</i><span>Pagamento</span><i>→</i><span>Estoque</span></div><div class="visual-footer"><span>◉ ORQUESTRAÇÃO</span><span>↗ OBSERVABILIDADE</span></div></div>
+            <div class="card-body"><div class="card-title-row"><h3>Meli Core Engine</h3><span>JAVA / BACK-END</span></div><p>Protótipo de checkout distribuído que explora orquestração SAGA, outbox transacional e recuperação de falhas.</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>Temporal</span><span>Kafka</span><span>PostgreSQL</span></div><a class="project-link" href="https://github.com/JTBCode86/meli-core-engine">Ver projeto no GitHub <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card">
+            <div class="card-top"><span>02 / ARQUITETURA ORIENTADA A EVENTOS</span><a href="https://github.com/JTBCode86/antifraude-simplificado" aria-label="Ver repositório Antifraude Simplificado">↗</a></div>
+            <div class="card-visual visual-fraud" aria-hidden="true"><div class="visual-caption">ANÁLISE / PROCESSAMENTO ASSÍNCRONO</div><div class="fraud-graphic"><span>TRANSAÇÃO</span><div class="scan-icon">⌁</div><span>ANÁLISE</span></div><div class="visual-footer"><span>◉ EVENTOS</span><span>↗ RASTREABILIDADE</span></div></div>
+            <div class="card-body"><div class="card-title-row"><h3>Antifraude Simplificado</h3><span>JAVA / EVENTOS</span></div><p>Microsserviços para análise antifraude fictícia, com mensageria, idempotência, revisão manual e observabilidade.</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>RabbitMQ</span><span>Kafka</span><span>Redis</span></div><a class="project-link" href="https://github.com/JTBCode86/antifraude-simplificado">Ver projeto no GitHub <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card">
+            <div class="card-top"><span>03 / CLOUD &amp; ENGENHARIA DE DADOS</span><a href="https://github.com/JTBCode86/developer-metrics-pipeline" aria-label="Ver repositório Developer Metrics Pipeline">↗</a></div>
+            <div class="card-visual visual-metrics" aria-hidden="true"><div class="visual-caption">PIPELINE / EVENTOS &amp; DADOS</div><div class="chart-bars"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="visual-footer"><span>◉ INGESTÃO</span><span>↗ MÉTRICAS</span></div></div>
+            <div class="card-body"><div class="card-title-row"><h3>Developer Metrics Pipeline</h3><span>.NET / CLOUD</span></div><p>Pipeline orientado a eventos para receber, validar e agregar métricas, com serviços AWS simulados no LocalStack.</p><div class="tags"><span>.NET</span><span>SQS</span><span>DynamoDB</span><span>LocalStack</span><span>React</span></div><a class="project-link" href="https://github.com/JTBCode86/developer-metrics-pipeline">Ver projeto no GitHub <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card">
+            <div class="card-top"><span>04 / ENGENHARIA DE DADOS</span><a href="https://github.com/JTBCode86/data-lake-localstack-demo" aria-label="Ver repositório Data Lake Lab">↗</a></div>
+            <div class="card-visual visual-lake" aria-hidden="true"><div class="visual-caption">DATA LAKE / INGESTÃO LOCAL</div><div class="lake-flow"><span>CSV</span><i>→</i><span>EVENTOS</span><i>→</i><span>PARQUET</span></div><div class="visual-footer"><span>◉ VALIDAÇÃO</span><span>↗ ANÁLISE</span></div></div>
+            <div class="card-body"><div class="card-title-row"><h3>Data Lake Lab</h3><span>PYTHON / DADOS</span></div><p>Laboratório local para ingestão de CSV, processamento assíncrono e análise de dados com Parquet e DuckDB.</p><div class="tags"><span>Python</span><span>LocalStack</span><span>S3</span><span>SQS</span><span>DuckDB</span></div><a class="project-link" href="https://github.com/JTBCode86/data-lake-localstack-demo">Ver projeto no GitHub <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+        <div class="more-projects"><p>Quer conhecer mais do meu trabalho?</p><a class="text-link" href="https://github.com/JTBCode86?tab=repositories">Ver todos os repositórios <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section skills" id="conhecimentos">
+      <div class="container">
+        <div class="section-heading"><div><p class="section-label"><span>03</span> / CONHECIMENTOS</p><h2>As ferramentas certas.<br><em>Para os desafios certos.</em></h2></div><p>Da concepção à operação, uma visão completa do ciclo de vida de software.</p></div>
+        <div class="skill-grid">
+          <div class="skill-group"><span class="skill-number">01</span><h3>Desenvolvimento</h3><p>Java · Spring Boot · C# · .NET · Python · React · TypeScript</p></div>
+          <div class="skill-group"><span class="skill-number">02</span><h3>Arquitetura &amp; Cloud</h3><p>Microsserviços · AWS · Temporal · Kafka · RabbitMQ · Docker · Terraform</p></div>
+          <div class="skill-group"><span class="skill-number">03</span><h3>Dados &amp; Observabilidade</h3><p>PostgreSQL · SQL Server · DynamoDB · OpenTelemetry · Prometheus · Grafana</p></div>
+        </div>
+        <div class="credentials"><span>FORMAÇÃO &amp; RECONHECIMENTOS</span><p>Pós-graduação pela FIA Business School · Certificações e treinamentos AWS e Microsoft</p><a href="https://www.credly.com/badges/2b4ab25b-cd33-4350-a3fa-16848e118ab0/public_url">Ver credencial AWS <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="container contact-inner"><div><p class="section-label"><span>04</span> / CONTATO</p><h2>Vamos construir algo <em>relevante?</em></h2><p>Estou sempre aberto a boas conversas sobre tecnologia, arquitetura e novos desafios.</p></div><div class="contact-actions"><a class="button button-primary" href="https://www.linkedin.com/in/jeanbarbosa">Conectar no LinkedIn <span aria-hidden="true">↗</span></a><a class="contact-github" href="https://github.com/JTBCode86">Acompanhar no GitHub <span aria-hidden="true">↗</span></a></div></div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><a class="footer-brand" href="#inicio">JB<span>.</span></a><p>Jean Barbosa <span> / </span> Engenharia de Software</p><a href="#inicio">Voltar ao início ↑</a></div></footer>
+</body>
+</html>
