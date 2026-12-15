@@ -17,6 +17,7 @@ a:focus-visible{outline:3px solid #65b992;outline-offset:4px}
 nav{display:flex;align-items:center;gap:35px;font-size:12px;color:#c5cfcd}
 nav a:hover,.text-link:hover,.project-link:hover{color:#7dcaa0}
 .nav-contact{border:1px solid #71817e;color:#fff;padding:12px 16px}.nav-contact span{color:var(--green);margin-left:10px}
+.language-switch{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:11px}.language-switch a{padding:7px 4px;color:#c5cfcd}.language-switch a[aria-current="page"]{color:var(--green);font-weight:700;border-bottom:1px solid var(--green)}
 .hero{background:var(--dark);color:#fff;overflow:hidden}
 .hero-grid{min-height:570px;display:grid;grid-template-columns:1fr .9fr;gap:80px;align-items:center;padding-top:74px;padding-bottom:72px}
 .eyebrow,.section-label{font-size:10px;font-weight:700;letter-spacing:.15em}
