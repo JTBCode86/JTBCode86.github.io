@@ -8,16 +8,7 @@ Abra `index.html` no navegador para português ou `en.html` para inglês. O sele
 
 Ao alterar o conteúdo, mantenha as versões em português e inglês sincronizadas. Para compartilhar diretamente em inglês, use <https://jtbcode86.github.io/en.html>.
 
-## Capturas dos projetos
-
-As imagens em `assets/` são quadros das demonstrações dos repositórios
-[Meli Core Engine](https://github.com/JTBCode86/meli-core-engine),
-[Antifraude Simplificado](https://github.com/JTBCode86/antifraude-simplificado),
-[Developer Metrics Pipeline](https://github.com/JTBCode86/developer-metrics-pipeline)
-e [Data Lake Lab](https://github.com/JTBCode86/data-lake-localstack-demo).
-A captura do Meli é ilustrativa, com dados simulados, e não demonstra o backend
-real. Os valores de cobertura nos cartões são metas configuradas na CI, não
-medições em tempo real.
+Os currículos para download ficam em `assets/PT-BR Jean Teixeira Barbosa.pdf` e `assets/EN-US Jean Teixeira Barbosa.pdf`. Revise os dados pessoais antes de substituí-los ou publicá-los. A imagem de compartilhamento usada nas duas versões é `assets/social-preview.png`.
 
 ## Publicar no GitHub Pages
 
