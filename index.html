@@ -5,6 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfólio de Jean Barbosa, engenheiro de software com foco em sistemas distribuídos, Java, .NET e AWS.">
   <meta name="theme-color" content="#111a24">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jean Barbosa | Engenharia de Software">
+  <meta property="og:description" content="Experiência em TI, sistemas distribuídos e projetos com Java, .NET e AWS.">
+  <meta property="og:url" content="https://jtbcode86.github.io/">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://jtbcode86.github.io/assets/meli-preview.png">
+  <meta property="og:image:alt" content="Painel ilustrativo de um projeto de checkout distribuído">
+  <meta property="og:image:width" content="1000">
+  <meta property="og:image:height" content="695">
   <title>Jean Barbosa | Engenharia de Software</title>
   <link rel="stylesheet" href="style.css">
   <link rel="alternate" hreflang="en" href="en.html">
@@ -17,6 +27,7 @@
       <a class="brand" href="#inicio" aria-label="Jean Barbosa, início"><span class="brand-mark">JB<span>.</span></span><span class="brand-text">Jean Barbosa <small>Engenharia de Software</small></span></a>
       <nav aria-label="Navegação principal">
         <a href="#sobre">Sobre</a>
+        <a href="#experiencia">Experiência</a>
         <a href="#projetos">Projetos</a>
         <a href="#conhecimentos">Conhecimentos</a>
         <a class="nav-contact" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
@@ -75,17 +86,28 @@
       </div>
     </section>
 
+    <section class="section experience" id="experiencia">
+      <div class="container about-grid">
+        <div><p class="section-label"><span>02</span> / EXPERIÊNCIA PROFISSIONAL</p><h2>Experiência em <em>ação.</em></h2></div>
+        <div class="experience-copy">
+          <h3>Engenharia de Software</h3>
+          <p>Atuação na concepção de sistemas e soluções resilientes e escaláveis, em empresas como:</p>
+          <ul class="experience-companies"><li>Itaú</li><li>Itaú BBA</li><li>Diebold</li><li>Ericson</li><li>BASF</li><li>Boehringer Ingelheim</li></ul>
+        </div>
+      </div>
+    </section>
+
     <section class="section projects" id="projetos">
       <div class="container">
         <div class="section-heading">
-          <div><p class="section-label"><span>02</span> / PROJETOS SELECIONADOS</p><h2>Ideias em <em>ação.</em></h2></div>
+          <div><p class="section-label"><span>03</span> / PROJETOS SELECIONADOS</p><h2>Ideias em <em>ação.</em></h2></div>
           <p>Projetos públicos e didáticos que demonstram como aplico arquitetura, tecnologia e boas práticas.</p>
         </div>
         <div class="project-grid">
           <article class="project-card featured">
             <div class="card-top"><span>01 / SISTEMAS DISTRIBUÍDOS</span><a href="https://github.com/JTBCode86/meli-core-engine" aria-label="Ver repositório Meli Core Engine">↗</a></div>
             <figure class="project-preview"><img src="assets/meli-preview.png" width="1000" height="695" loading="lazy" alt="Painel ilustrativo de saúde e métricas do checkout"><figcaption>Captura ilustrativa com dados simulados</figcaption></figure>
-            <div class="card-body"><div class="card-title-row"><h3>Meli Core Engine</h3><span>JAVA / BACK-END</span></div><p>Protótipo de checkout distribuído que explora orquestração SAGA, outbox transacional e recuperação de falhas.</p><dl class="project-details"><div><dt>Problema:</dt><dd>Coordenar um checkout distribuído que continue consistente mesmo quando partes do fluxo falham.</dd></div><div><dt>Decisão:</dt><dd>SAGA com Temporal e outbox transacional apoiam a consistência e a recuperação após falhas, ao custo de operar o orquestrador.</dd></div></dl><div class="tags"><span>Java</span><span>Spring Boot</span><span>Temporal</span><span>Kafka</span><span>PostgreSQL</span></div><p class="project-evidence"><strong>Validação:</strong> CI exige 95% de cobertura de linhas medidas. <a href="https://github.com/JTBCode86/meli-core-engine#testes-e-cobertura">Ver evidências</a></p><a class="project-link" href="https://github.com/JTBCode86/meli-core-engine">Ver projeto no GitHub <span aria-hidden="true">↗</span></a></div>
+            <div class="card-body"><div class="card-title-row"><h3>Meli Core Engine</h3><span>JAVA / BACK-END</span></div><p>Protótipo de checkout distribuído que explora orquestração SAGA, outbox transacional e recuperação de falhas. Projeto didático independente criado no contexto do bootcamp Desenvolva+ Semi Senior.</p><dl class="project-details"><div><dt>Problema:</dt><dd>Coordenar um checkout distribuído que continue consistente mesmo quando partes do fluxo falham.</dd></div><div><dt>Decisão:</dt><dd>SAGA com Temporal e outbox transacional apoiam a consistência e a recuperação após falhas, ao custo de operar o orquestrador.</dd></div></dl><div class="tags"><span>Java</span><span>Spring Boot</span><span>Temporal</span><span>Kafka</span><span>PostgreSQL</span></div><p class="project-evidence"><strong>Validação:</strong> CI exige 95% de cobertura de linhas medidas. <a href="https://github.com/JTBCode86/meli-core-engine#testes-e-cobertura">Ver evidências</a></p><a class="project-link" href="https://github.com/JTBCode86/meli-core-engine">Ver projeto no GitHub <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="project-card">
             <div class="card-top"><span>02 / ARQUITETURA ORIENTADA A EVENTOS</span><a href="https://github.com/JTBCode86/antifraude-simplificado" aria-label="Ver repositório Antifraude Simplificado">↗</a></div>
@@ -109,7 +131,7 @@
 
     <section class="section skills" id="conhecimentos">
       <div class="container">
-        <div class="section-heading"><div><p class="section-label"><span>03</span> / CONHECIMENTOS</p><h2>As ferramentas certas.<br><em>Para os desafios certos.</em></h2></div><p>Da concepção à operação, uma visão completa do ciclo de vida de software.</p></div>
+        <div class="section-heading"><div><p class="section-label"><span>04</span> / CONHECIMENTOS</p><h2>As ferramentas certas.<br><em>Para os desafios certos.</em></h2></div><p>Da concepção à operação, uma visão completa do ciclo de vida de software.</p></div>
         <div class="skill-grid">
           <div class="skill-group"><span class="skill-number">01</span><h3>Desenvolvimento</h3><p>Java · Spring Boot · C# · .NET · Python · React · TypeScript</p></div>
           <div class="skill-group"><span class="skill-number">02</span><h3>Arquitetura &amp; Cloud</h3><p>Microsserviços · AWS · Temporal · Kafka · RabbitMQ · Docker · Terraform</p></div>
@@ -120,7 +142,7 @@
     </section>
 
     <section class="contact" id="contato">
-      <div class="container contact-inner"><div><p class="section-label"><span>04</span> / CONTATO</p><h2>Vamos construir algo <em>relevante?</em></h2><p>Estou sempre aberto a boas conversas sobre tecnologia, arquitetura e novos desafios.</p></div><div class="contact-actions"><a class="button button-primary" href="https://www.linkedin.com/in/jeanbarbosa">Conectar no LinkedIn <span aria-hidden="true">↗</span></a><a class="contact-github" href="https://github.com/JTBCode86">Acompanhar no GitHub <span aria-hidden="true">↗</span></a></div></div>
+      <div class="container contact-inner"><div><p class="section-label"><span>05</span> / CONTATO</p><h2>Vamos construir algo <em>relevante?</em></h2><p>Estou sempre aberto a boas conversas sobre tecnologia, arquitetura e novos desafios.</p></div><div class="contact-actions"><a class="button button-primary" href="https://www.linkedin.com/in/jeanbarbosa">Conectar no LinkedIn <span aria-hidden="true">↗</span></a><a class="contact-github" href="mailto:jeanbarbosa.it@gmail.com">jeanbarbosa.it@gmail.com <span aria-hidden="true">↗</span></a><a class="contact-github" href="https://github.com/JTBCode86">Acompanhar no GitHub <span aria-hidden="true">↗</span></a></div></div>
     </section>
   </main>
   <footer><div class="container footer-inner"><a class="footer-brand" href="#inicio">JB<span>.</span></a><p>Jean Barbosa <span> / </span> Engenharia de Software</p><a href="#inicio">Voltar ao início ↑</a></div></footer>
